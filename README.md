@@ -1,16 +1,81 @@
-# React + Vite
+# Somashekar Veerla | Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio! I'm a Computer Science and Engineering graduate specializing in Data Science, passionate about Data Analytics, Machine Learning, and building technology-driven solutions.
 
-Currently, two official plugins are available:
+This portfolio showcases my professional journey, technical skills, projects, education, achievements, and certifications.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Portfolio Sections
 
-## React Compiler
+- **Story** – About me and my professional journey.
+- **Skills** – Technical skills and tools.
+- **Experience** – Internship and practical experience.
+- **Projects** – Academic and personal projects.
+- **Education** – Academic background.
+- **Achievements** – Accomplishments and milestones.
+- **Certifications** – Courses and certifications.
+- **Contact** – Get in touch with me.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Framer Motion
+- Vite
+- Lucide React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📊 Areas of Interest
+
+- Data Analytics
+- Business Intelligence
+- Machine Learning
+- Data Visualization
+- SQL and Python
+
+## 🚀 Run Locally
+
+Clone this repository:
+
+```bash
+git clone https://github.com/SOMASEKHAR55/soma-sekhar-portfolio.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd somashekar-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## 📄 Resume
+
+My resume is available in the portfolio under the Resume section.
+
+## 🔗 Connect With Me
+
+- **GitHub:** https://github.com/SOMASEKHAR55
+- **LinkedIn:** Add your LinkedIn profile URL here.
+
+---
+
+⭐ Thank you for visiting my portfolio!
+
+**Designed and developed by Somashekar Veerla.**
